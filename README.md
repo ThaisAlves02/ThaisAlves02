@@ -1,6 +1,6 @@
 ## Olá! Eu sou a Thais Alves
 
-- 🌱 Estou estudando Java Script
+- 🌱 Estou estudando Python
   
 
 
