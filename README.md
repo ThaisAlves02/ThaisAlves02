@@ -1,93 +1,146 @@
-# 👩‍💻 Olá, mundo! Eu sou [SEU NOME]
+# Olá! Eu sou [SEU NOME] 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Explorando+Python+e+Tecnologia;Aprendendo.+Construindo.+Evoluindo." alt="Animação de apresentação" />
+### Estudante de Desenvolvimento de Sistemas | Tecnologia | Segurança da Informação
 
-🎓 Estudante de **Técnico em Desenvolvimento de Sistemas**, apaixonada por tecnologia, programação e pela possibilidade de transformar ideias em soluções.
+Sou estudante de **Desenvolvimento de Sistemas**, interessado em programação, tecnologia e resolução de problemas. Estou construindo minha jornada na área de desenvolvimento, explorando diferentes tecnologias e desenvolvendo projetos para colocar meus conhecimentos em prática.
 
-Atualmente, estou desenvolvendo minhas habilidades em programação, lógica computacional e segurança da informação, sempre buscando aprender através da prática e de novos desafios.
-
----
-
-## 🚀 Sobre mim
-
-- 🎓 Estudante de Desenvolvimento de Sistemas.
-- 🐍 Desenvolvendo conhecimentos em Python.
-- 🗄️ Estudando bancos de dados e SQL.
-- 🔐 Interessada em Segurança da Informação.
-- 💡 Gosto de aprender, experimentar tecnologias e desenvolver projetos.
-- 📚 Em constante evolução na área de tecnologia.
-
-**Meu objetivo:** construir uma carreira sólida em tecnologia, desenvolvendo soluções eficientes e expandindo continuamente meus conhecimentos.
+Tenho também grande interesse em **Segurança da Informação**, área na qual pretendo aprofundar meus conhecimentos e construir minha carreira.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 💻 Tecnologias e ferramentas
 
-### Linguagens e desenvolvimento
+Aqui estão algumas das tecnologias e ferramentas que fazem parte da minha jornada de aprendizado. Os níveis indicam meu conhecimento atual em cada uma.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Legenda dos níveis**
 
-### Ferramentas
+- 🟢 Básico — Conheço os fundamentos e realizo tarefas simples.
+- 🟡 Intermediário — Consigo desenvolver soluções com autonomia e resolver problemas comuns.
+- 🔵 Avançado — Tenho domínio consistente e consigo trabalhar com recursos mais complexos.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<details open>
+<summary><strong>🐍 Linguagens de programação</strong></summary>
 
-> Tecnologias em estudo e prática. Esta lista será atualizada conforme minha evolução.
+| Tecnologia | Nível |
+|:---|:---:|
+| Python | 🟢 Básico |
+| SQL | 🟢 Básico |
+| JavaScript | 🟢 Básico |
 
----
+</details>
 
-## 📂 Projetos
+<details>
+<summary><strong>🌐 Desenvolvimento</strong></summary>
 
-Aqui compartilho meus projetos acadêmicos, experimentos e aplicações desenvolvidas durante minha jornada de aprendizado.
+| Tecnologia | Nível |
+|:---|:---:|
+| HTML5 | 🟢 Básico |
+| CSS3 | 🟢 Básico |
+| Programação Orientada a Objetos | 🟢 Básico |
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Nome do projeto] | [Breve descrição] | Python |
-| [Nome do projeto] | [Breve descrição] | SQL |
-| [Nome do projeto] | [Breve descrição] | [Tecnologias] |
+</details>
 
-🔎 Confira meus repositórios para acompanhar minha evolução.
+<details>
+<summary><strong>🛠️ Ferramentas</strong></summary>
 
----
+| Ferramenta | Nível |
+|:---|:---:|
+| Git | 🟢 Básico |
+| GitHub | 🟢 Básico |
+| Visual Studio Code | 🟢 Básico |
 
-## 📊 Estatísticas GitHub
+</details>
 
-<div align="center">
+<details>
+<summary><strong>🔐 Segurança da Informação</strong></summary>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+| Área | Nível |
+|:---|:---:|
+| Segurança da Informação | Em aprendizado |
+| Redes de computadores | Em aprendizado |
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Atualmente focada em
-
-- Aprimorar minha lógica de programação.
-- Desenvolver aplicações com Python.
-- Aprofundar meus conhecimentos em orientação a objetos.
-- Aprender e praticar SQL e bancos de dados.
-- Explorar conceitos de segurança da informação.
-- Desenvolver projetos para consolidar o aprendizado.
-
----
-
-## 📫 Vamos nos conectar?
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU_USUARIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINK_LINKEDIN)
+</details>
 
 ---
 
-<div align="center">
+## 🚀 Projetos
 
-### ✨ "A melhor maneira de aprender é construindo."
+Projetos acadêmicos e pessoais desenvolvidos para praticar, experimentar ideias e ampliar meus conhecimentos.
 
-![Visitor Count](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=38BDF8&style=flat-square&label=VISITANTES)
+<details>
+<summary><strong>🤖 JARVIS — Assistente inteligente</strong></summary>
 
-</div>
+Projeto pessoal inspirado no assistente do universo Iron Man.
+
+**Objetivo:** explorar programação, automação, inteligência artificial e interação entre dispositivos.
+
+**Áreas de interesse:** Python, inteligência artificial, automação e eletrônica.
+
+**Status:** Ideia / planejamento.
+
+</details>
+
+<details>
+<summary><strong>🦋 Barbie Butterfly Phone</strong></summary>
+
+Projeto pessoal para desenvolver uma versão funcional do icônico telefone em formato de borboleta.
+
+**Objetivo:** construir um dispositivo com funcionamento de smartphone e hardware personalizado.
+
+**Áreas de interesse:** eletrônica, programação, hardware e design de dispositivos.
+
+**Status:** Ideia / planejamento.
+
+</details>
+
+<details>
+<summary><strong>👗 Guarda-roupa virtual</strong></summary>
+
+Sistema inspirado em ferramentas de combinação de roupas, com foco em explorar programação e criar uma experiência interativa.
+
+**Áreas de interesse:** desenvolvimento de sistemas, lógica de programação e interface.
+
+**Status:** Ideia / planejamento.
+
+</details>
+
+---
+
+## 📚 Atualmente estudando
+
+- Fundamentos de programação com Python.
+- Programação Orientada a Objetos.
+- Banco de dados e SQL.
+- Desenvolvimento de sistemas.
+- Fundamentos de Segurança da Informação.
+
+---
+
+## 🎯 Objetivos
+
+- Aprimorar minhas habilidades em desenvolvimento de sistemas.
+- Construir projetos práticos e funcionais.
+- Aprofundar meus conhecimentos em programação.
+- Estudar Segurança da Informação.
+- Explorar tecnologias e desenvolver soluções criativas.
+
+---
+
+## 📊 GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](SEU_LINK_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github)](https://github.com/SEU_USUARIO)
+
+---
+
+<p align="center">
+  <i>"Sempre aprendendo, construindo e explorando novas possibilidades através da tecnologia."</i>
+</p>
