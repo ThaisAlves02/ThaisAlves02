@@ -1,29 +1,44 @@
+<!-- Banner Animado no Topo -->
 <div align="center">
-
-# Olá, eu sou a Thais Alves! 👋
-
-**Estudante de Desenvolvimento de Sistemas | Foco em Back-end, Banco de Dados e Web**
-
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:seu-email@exemplo.com)
-
+  <img width="100%" src="https://vercel.app" />
 </div>
 
+<!-- Texto Dinâmico (Efeito Digitação) -->
+<div align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Botões de Contato -->
+<div align="center">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://shields.io" alt="Gmail" />
+  </a>
+</div>
+
+<br/>
+
 ---
 
-### 👩‍💻 Sobre mim
+### 👩‍💻 Sobre Mim
 
-Sou estudante do curso **Técnico em Desenvolvimento de Sistemas**, construindo uma base sólida em lógica de programação, desenvolvimento back-end, modelagem de bancos de dados relacionais e desenvolvimento web. Gosto de transformar regras de negócio em código limpo, organizado e funcional.
+Sou estudante do curso **Técnico em Desenvolvimento de Sistemas**, apaixonada por tecnologia, resolução de problemas e construção de sistemas estruturados. Busco constantemente evoluir minhas habilidades técnicas com foco em boas práticas de código e versionamento.
 
-- 🌱 Atualmente aprofundando meus conhecimentos em **Desenvolvimento Web (HTML5, CSS3 e JavaScript)** e **Boas Práticas com Git/GitHub**.
-- 📂 Todo o meu progresso acadêmico organizado por Unidades Curriculares está disponível no repositório **[Técnico em Desenvolvimento de Sistemas](https://github.com)**.
-- 🎯 Em busca de oportunidades de **estágio** para aplicar meus conhecimentos e evoluir em equipe.
+- 🌱 **Atualmente estudando:** Desenvolvimento Web (**HTML5**), lógica aplicada e arquitetura de projetos.
+- 📂 **Jornada Acadêmica:** Acompanhe todas as minhas atividades organizadas por Unidades Curriculares no repositório **[Técnico em Desenvolvimento de Sistemas](https://github.com)**.
+- 🎯 **Objetivo:** Conquistar uma oportunidade de **estágio** na área de desenvolvimento para contribuir em projetos reais e aprender com a equipe.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### 🚀 Stack Tecnológica
 
-<div align="left">
+<div align="center">
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="PostgreSQL" />
   <img src="https://shields.io" alt="SQL" />
@@ -32,11 +47,20 @@ Sou estudante do curso **Técnico em Desenvolvimento de Sistemas**, construindo 
   <img src="https://shields.io" alt="GitHub" />
 </div>
 
+<br/>
+
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 Métricas e Evolução no GitHub
 
 <div align="center">
-  <img height="165em" src="https://vercel.app" alt="Estatísticas do GitHub de Thais Alves" />
-  <img height="165em" src="https://vercel.app" alt="Linguagens mais usadas por Thais Alves" />
+  <img height="170em" src="https://vercel.app" alt="Estatísticas do GitHub" />
+  <img height="170em" src="https://vercel.app" alt="Linguagens Mais Usadas" />
+</div>
+
+<br/>
+
+<!-- Rodapé Ondulado -->
+<div align="center">
+  <img width="100%" src="https://vercel.app" />
 </div>
