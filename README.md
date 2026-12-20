@@ -1,18 +1,42 @@
-## Olá! Eu sou a Thais Alves
+<div align="center">
 
-- 🌱 Estou estudando Python
-  
+# Olá, eu sou a Thais Alves! 👋
 
+**Estudante de Desenvolvimento de Sistemas | Foco em Back-end, Banco de Dados e Web**
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Thais-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Thais-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Thais-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Gmail](https://shields.io)](mailto:seu-email@exemplo.com)
+
 </div>
-  
-  ##
-  
-<div>
-  <a href="https://www.linkedin.com/in/thais-graziele?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
+
+---
+
+### 👩‍💻 Sobre mim
+
+Sou estudante do curso **Técnico em Desenvolvimento de Sistemas**, construindo uma base sólida em lógica de programação, desenvolvimento back-end, modelagem de bancos de dados relacionais e desenvolvimento web. Gosto de transformar regras de negócio em código limpo, organizado e funcional.
+
+- 🌱 Atualmente aprofundando meus conhecimentos em **Desenvolvimento Web (HTML5, CSS3 e JavaScript)** e **Boas Práticas com Git/GitHub**.
+- 📂 Todo o meu progresso acadêmico organizado por Unidades Curriculares está disponível no repositório **[Técnico em Desenvolvimento de Sistemas](https://github.com)**.
+- 🎯 Em busca de oportunidades de **estágio** para aplicar meus conhecimentos e evoluir em equipe.
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div align="left">
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+</div>
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" alt="Estatísticas do GitHub de Thais Alves" />
+  <img height="165em" src="https://vercel.app" alt="Linguagens mais usadas por Thais Alves" />
 </div>
