@@ -42,7 +42,7 @@ versionamento estruturado e aprendizado contínuo.
       </pre>
     </td>
     <td width="28%" align="center">
-       <img src="https://githubusercontent.com" width="155" alt="Aranha Cibernética HUD"/>
+      <img src="./assets/spider-bot.svg" width="160" alt="Spider Bot Cyberpunk Animada"/>
     </td>
   </tr>
 </table>
