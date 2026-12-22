@@ -42,7 +42,7 @@ versionamento estruturado e aprendizado contínuo.
       </pre>
     </td>
     <td width="28%" align="center">
-      <img src="./spider-hud.svg" width="155" alt="Aranha Cibernética HUD" />
+       <img src="https://githubusercontent.com" width="155" alt="Aranha Cibernética HUD"/>
     </td>
   </tr>
 </table>
