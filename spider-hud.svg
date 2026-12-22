@@ -1,4 +1,22 @@
 <svg width="160" height="170" viewBox="0 0 160 170" xmlns="http://w3.org">
+  <style>
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+    @keyframes floatSpider {
+      0%, 100% { transform: translateY(-5px); }
+      50% { transform: translateY(7px); }
+    }
+    @keyframes blinkEyes {
+      0%, 45%, 55%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .led { animation: pulseLed 1.5s infinite ease-in-out; }
+    .spider { animation: floatSpider 3.5s infinite ease-in-out; }
+    .eye { animation: blinkEyes 4s infinite; }
+  </style>
+
   <!-- Fundo Terminal Escuro com Borda Neon Dupla -->
   <rect x="2" y="2" width="156" height="166" rx="6" fill="#050806" stroke="#00FF41" stroke-width="1" stroke-opacity="0.35"/>
   <rect x="5" y="5" width="150" height="160" rx="4" fill="#050806" stroke="#00FF41" stroke-width="1.5"/>
@@ -7,20 +25,14 @@
   <line x1="5" y1="30" x2="155" y2="30" stroke="#00FF41" stroke-width="1" stroke-opacity="0.4"/>
   <line x1="5" y1="142" x2="155" y2="142" stroke="#00FF41" stroke-width="1" stroke-opacity="0.4"/>
   <text x="13" y="21" fill="#00FF41" font-family="monospace" font-size="9.5" font-weight="bold">&gt; SPIDER_BOT.EXE</text>
-  <circle cx="141" cy="18" r="3.5" fill="#00FF41">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
-  </circle>
+  <circle class="led" cx="141" cy="18" r="3.5" fill="#00FF41"/>
 
   <!-- Fio da Teia Digital -->
-  <line x1="80" y1="30" x2="80" y2="75" stroke="#00FF41" stroke-width="1.5" stroke-dasharray="3,2">
-    <animate attributeName="y2" values="70;82;70" dur="3.5s" repeatCount="indefinite" />
-  </line>
+  <line x1="80" y1="30" x2="80" y2="85" stroke="#00FF41" stroke-width="1.5" stroke-dasharray="3,2"/>
 
   <!-- Grupo da Aranha Pixel Art Animada -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,-5; 0,7; 0,-5" dur="3.5s" repeatCount="indefinite" />
-
-    <!-- Pernas Esquerdas (Pixel Art) -->
+  <g class="spider">
+    <!-- Pernas Esquerdas -->
     <rect x="44" y="68" width="12" height="4" fill="#00FF41"/>
     <rect x="36" y="72" width="8" height="4" fill="#00FF41"/>
     <rect x="32" y="76" width="4" height="8" fill="#00FF41"/>
@@ -37,7 +49,7 @@
     <rect x="40" y="106" width="8" height="4" fill="#00FF41"/>
     <rect x="36" y="110" width="4" height="8" fill="#00FF41"/>
 
-    <!-- Pernas Direitas (Pixel Art) -->
+    <!-- Pernas Direitas -->
     <rect x="104" y="68" width="12" height="4" fill="#00FF41"/>
     <rect x="116" y="72" width="8" height="4" fill="#00FF41"/>
     <rect x="124" y="76" width="4" height="8" fill="#00FF41"/>
@@ -54,25 +66,20 @@
     <rect x="112" y="106" width="8" height="4" fill="#00FF41"/>
     <rect x="120" y="110" width="4" height="8" fill="#00FF41"/>
 
-    <!-- Corpo / Abdômen Pixel Art -->
+    <!-- Corpo / Abdômen -->
     <rect x="64" y="68" width="32" height="24" fill="#00FF41"/>
     <rect x="60" y="72" width="40" height="16" fill="#00FF41"/>
-    <!-- Detalhe interno do núcleo -->
     <rect x="72" y="74" width="16" height="10" fill="#050806"/>
     <rect x="76" y="76" width="8" height="6" fill="#00FF41"/>
 
     <!-- Cabeça / Cefalotórax -->
     <rect x="64" y="94" width="32" height="14" fill="#00FF41"/>
     
-    <!-- Olhos Cibernéticos (Piscando) -->
+    <!-- Olhos Cibernéticos -->
     <rect x="68" y="100" width="6" height="6" fill="#050806"/>
     <rect x="86" y="100" width="6" height="6" fill="#050806"/>
-    <rect x="70" y="102" width="3" height="3" fill="#FFFFFF">
-      <animate attributeName="opacity" values="1;0;1" dur="4s" repeatCount="indefinite" />
-    </rect>
-    <rect x="88" y="102" width="3" height="3" fill="#FFFFFF">
-      <animate attributeName="opacity" values="1;0;1" dur="4s" repeatCount="indefinite" />
-    </rect>
+    <rect class="eye" x="70" y="102" width="3" height="3" fill="#FFFFFF"/>
+    <rect class="eye" x="88" y="102" width="3" height="3" fill="#FFFFFF"/>
   </g>
 
   <!-- Rodapé do HUD -->
