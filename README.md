@@ -1,146 +1,119 @@
-# Olá! Eu sou [SEU NOME] 👋
+<!-- HEADER TERMINAL CYBERPUNK -->
+<div align="center">
+  <img width="100%" src="https://vercel.app" alt="Banner Thais Alves" />
+</div>
 
-### Estudante de Desenvolvimento de Sistemas | Tecnologia | Segurança da Informação
+<!-- TEXTO DE DIGITAÇÃO NEON -->
+<div align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
 
-Sou estudante de **Desenvolvimento de Sistemas**, interessado em programação, tecnologia e resolução de problemas. Estou construindo minha jornada na área de desenvolvimento, explorando diferentes tecnologias e desenvolvendo projetos para colocar meus conhecimentos em prática.
+<!-- BOTÕES DE CONTATO -->
+<div align="center">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://shields.io" alt="E-mail" />
+  </a>
+</div>
 
-Tenho também grande interesse em **Segurança da Informação**, área na qual pretendo aprofundar meus conhecimentos e construir minha carreira.
-
----
-
-## 💻 Tecnologias e ferramentas
-
-Aqui estão algumas das tecnologias e ferramentas que fazem parte da minha jornada de aprendizado. Os níveis indicam meu conhecimento atual em cada uma.
-
-**Legenda dos níveis**
-
-- 🟢 Básico — Conheço os fundamentos e realizo tarefas simples.
-- 🟡 Intermediário — Consigo desenvolver soluções com autonomia e resolver problemas comuns.
-- 🔵 Avançado — Tenho domínio consistente e consigo trabalhar com recursos mais complexos.
-
-<details open>
-<summary><strong>🐍 Linguagens de programação</strong></summary>
-
-| Tecnologia | Nível |
-|:---|:---:|
-| Python | 🟢 Básico |
-| SQL | 🟢 Básico |
-| JavaScript | 🟢 Básico |
-
-</details>
-
-<details>
-<summary><strong>🌐 Desenvolvimento</strong></summary>
-
-| Tecnologia | Nível |
-|:---|:---:|
-| HTML5 | 🟢 Básico |
-| CSS3 | 🟢 Básico |
-| Programação Orientada a Objetos | 🟢 Básico |
-
-</details>
-
-<details>
-<summary><strong>🛠️ Ferramentas</strong></summary>
-
-| Ferramenta | Nível |
-|:---|:---:|
-| Git | 🟢 Básico |
-| GitHub | 🟢 Básico |
-| Visual Studio Code | 🟢 Básico |
-
-</details>
-
-<details>
-<summary><strong>🔐 Segurança da Informação</strong></summary>
-
-| Área | Nível |
-|:---|:---:|
-| Segurança da Informação | Em aprendizado |
-| Redes de computadores | Em aprendizado |
-
-</details>
+<br/>
 
 ---
 
-## 🚀 Projetos
+### `> 01 // SYSTEM_BIO`
 
-Projetos acadêmicos e pessoais desenvolvidos para praticar, experimentar ideias e ampliar meus conhecimentos.
+<table>
+  <tr>
+    <td width="72%">
+      <pre lang="text">
+> USER: Thais Alves
+> ROLE: Estudante de Desenvolvimento de Sistemas
+> LOCATION: Brasil
+> STATUS: Online & Codando
 
-<details>
-<summary><strong>🤖 JARVIS — Assistente inteligente</strong></summary>
-
-Projeto pessoal inspirado no assistente do universo Iron Man.
-
-**Objetivo:** explorar programação, automação, inteligência artificial e interação entre dispositivos.
-
-**Áreas de interesse:** Python, inteligência artificial, automação e eletrônica.
-
-**Status:** Ideia / planejamento.
-
-</details>
-
-<details>
-<summary><strong>🦋 Barbie Butterfly Phone</strong></summary>
-
-Projeto pessoal para desenvolver uma versão funcional do icônico telefone em formato de borboleta.
-
-**Objetivo:** construir um dispositivo com funcionamento de smartphone e hardware personalizado.
-
-**Áreas de interesse:** eletrônica, programação, hardware e design de dispositivos.
-
-**Status:** Ideia / planejamento.
-
-</details>
-
-<details>
-<summary><strong>👗 Guarda-roupa virtual</strong></summary>
-
-Sistema inspirado em ferramentas de combinação de roupas, com foco em explorar programação e criar uma experiência interativa.
-
-**Áreas de interesse:** desenvolvimento de sistemas, lógica de programação e interface.
-
-**Status:** Ideia / planejamento.
-
-</details>
+Construindo uma base sólida em lógica de programação, 
+desenvolvimento back-end, modelagem de bancos de dados 
+relacionais e desenvolvimento web. Foco em código limpo, 
+versionamento estruturado e aprendizado contínuo.
+      </pre>
+    </td>
+    <td width="28%" align="center">
+      <img src="./spider-hud.svg" width="155" alt="Aranha Cibernética HUD" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📚 Atualmente estudando
+### `> 02 // SKILL_MATRIX & NÍVEL DE DOMÍNIO`
 
-- Fundamentos de programação com Python.
-- Programação Orientada a Objetos.
-- Banco de dados e SQL.
-- Desenvolvimento de sistemas.
-- Fundamentos de Segurança da Informação.
+| Tecnologia / Ferramenta | Nível | Barra de Progresso | Aplicação Prática |
+| :--- | :---: | :--- | :--- |
+| **Python** | Intermediário | `████████░░` **75%** | Lógica, POO, Arquivos & Interfaces Desktop |
+| **Git & GitHub** | Intermediário | `███████░░░` **70%** | Branches, Commits Semânticos & Portfólio |
+| **PostgreSQL / SQL** | Básico - Interm. | `██████░░░░` **60%** | Modelagem Relacional, Queries & CRUD |
+| **HTML5** | Em Evolução | `████░░░░░░` **45%** | Estrutura Semântica & Web (UC 07) |
 
----
-
-## 🎯 Objetivos
-
-- Aprimorar minhas habilidades em desenvolvimento de sistemas.
-- Construir projetos práticos e funcionais.
-- Aprofundar meus conhecimentos em programação.
-- Estudar Segurança da Informação.
-- Explorar tecnologias e desenvolver soluções criativas.
-
----
-
-## 📊 GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+<div align="center">
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+</div>
 
 ---
 
-## 📫 Contato
+### `> 03 // ACADEMIC_MAINFRAME (REPOSITÓRIO DO CURSO)`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](SEU_LINK_LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github)](https://github.com/SEU_USUARIO)
+> Repositório central com todas as **7 Unidades Curriculares (UCs)** organizadas por módulos, exercícios práticos e mini sistemas.
+
+<div align="center">
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Acessar Repositório do Curso" />
+  </a>
+</div>
 
 ---
 
-<p align="center">
-  <i>"Sempre aprendendo, construindo e explorando novas possibilidades através da tecnologia."</i>
-</p>
+### `> 04 // DEPLOYED_PROJECTS (DESLIZE PARA O LADO ->)`
+
+*(Clique em qualquer card para abrir o repositório correspondente e explorar o código)*
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://vercel.app" alt="Projeto Integrador" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://vercel.app" alt="Gestão de Incidentes" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://vercel.app" alt="Sistema CRUD Temático" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `> 05 // SYSTEM_TELEMETRY`
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" alt="Estatísticas do GitHub" />
+  <img height="165em" src="https://vercel.app" alt="Linguagens Mais Usadas" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://vercel.app" alt="Footer Terminal" />
+</div>
